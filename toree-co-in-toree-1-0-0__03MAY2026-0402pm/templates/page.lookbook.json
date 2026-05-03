@@ -1,0 +1,411 @@
+{
+  "sections": {
+    "separator_MqmnLB": {
+      "type": "separator",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": true,
+        "color-background": "#e6e6e6",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_9GmFrG": {
+      "type": "rich-text",
+      "blocks": {
+        "text_arpx6x": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our fashion inspirations</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_NQj6Fb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop the look",
+            "disable_on_mobile": false,
+            "size_heading": 200,
+            "size_heading_mobile": 140
+          }
+        }
+      },
+      "block_order": [
+        "text_arpx6x",
+        "heading_NQj6Fb"
+      ],
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 24,
+        "margin-bottom": 0
+      }
+    },
+    "16540314906fe3fb2b": {
+      "type": "lookbook",
+      "blocks": {
+        "165403149033c6e38b-0": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "e0e65e1d-9db5-40fb-aa20-ca8d64764927": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "914a1ef1-2299-430f-b59f-c92b47c0b2c0": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "96385f4d-1978-4698-a429-dcb4ce024765": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "7b1b6bc3-f154-471d-b3b4-f28018c67f9c": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "f4ac8b60-e686-4437-91b9-da06bb0d48a9": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "dc1e9b66-7129-4303-8b3e-6ab6814c66a7": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "e8ea11e0-aaca-4515-b1ff-2c9ad9ff6eb3": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "9f4a9a8b-d9ef-4fbe-aa5c-dbde2e0811c3": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "c56510b3-3068-455a-9bac-ca00e8ea36bf": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "e55ded58-1cd5-423c-83df-a15ea51295cb": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "image_qf3KC4": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "image_bntbaT": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "image_EFQJ3P": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        },
+        "image_4LCmNq": {
+          "type": "image",
+          "settings": {
+
+            "button_select": "secondary",
+
+          }
+        }
+      },
+      "block_order": [
+        "165403149033c6e38b-0",
+        "e0e65e1d-9db5-40fb-aa20-ca8d64764927",
+        "914a1ef1-2299-430f-b59f-c92b47c0b2c0",
+        "96385f4d-1978-4698-a429-dcb4ce024765",
+        "7b1b6bc3-f154-471d-b3b4-f28018c67f9c",
+        "f4ac8b60-e686-4437-91b9-da06bb0d48a9",
+        "dc1e9b66-7129-4303-8b3e-6ab6814c66a7",
+        "e8ea11e0-aaca-4515-b1ff-2c9ad9ff6eb3",
+        "9f4a9a8b-d9ef-4fbe-aa5c-dbde2e0811c3",
+        "c56510b3-3068-455a-9bac-ca00e8ea36bf",
+        "e55ded58-1cd5-423c-83df-a15ea51295cb",
+        "image_qf3KC4",
+        "image_bntbaT",
+        "image_EFQJ3P",
+        "image_4LCmNq"
+      ],
+      "settings": {
+        "heading": "",
+        "show_icons": false,
+        "heading_disable_on_mobile": false,
+        "full-width-enabled": true,
+        "column_gap_desk": 8,
+        "column_gap": 8,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 0,
+        "margin-bottom": 24
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "compact-size-enabled": true,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "rich_text_with_image_HmxbPt": {
+      "type": "rich-text-with-image",
+      "blocks": {
+        "heading_AwQkNx": {
+          "type": "heading",
+          "settings": {
+            "subheading": "<p>Nothing has inspired you ? Check out our collections</p>",
+            "font_uppercase": "none",
+            "disable_on_mobile": false
+          }
+        },
+        "text_9f8UQ8": {
+          "type": "text",
+          "settings": {
+            "text": "From elegant dresses PICTURE1 to chic  skirts PICTURE2 and cozy PICTURE3 jumpers!",
+            "font_uppercase": "none",
+            "disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 230,
+            "line_height": 1.3,
+
+
+
+
+
+
+          }
+        }
+      },
+      "block_order": [
+        "heading_AwQkNx",
+        "text_9f8UQ8"
+      ],
+      "settings": {
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "button_XRmVGq": {
+      "type": "button",
+      "settings": {
+        "button_select": "link",
+        "button_horizontal_position": "center",
+        "button_label": "View all collections",
+
+        "margin-top": 0,
+        "margin-bottom": 76,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_section_FNDy7p": {
+      "type": "video-section",
+      "blocks": {
+        "text_VTzQfY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Most-loved collections</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_CDMYpm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cosy &\nComfort",
+            "disable_on_mobile": false,
+            "size_heading": 300,
+            "size_heading_mobile": 220
+          }
+        },
+        "button_X7nQMb": {
+          "type": "button",
+          "settings": {
+            "button_select": "secondary",
+            "button_label": "Check now",
+
+            "button_link_in_new_window": false,
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "text_VTzQfY",
+        "heading_CDMYpm",
+        "button_X7nQMb"
+      ],
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "content_position": "over_image",
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 560,
+        "mobile_fixed_height": 460,
+
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "layout_mobile": "video",
+        "layout": "hero_first",
+        "color-heading-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "#ffffff",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+
+        "desktop_text_vertical_position": "bottom",
+        "desktop_text_horizontal_position": "left",
+
+        "mobile_text_vertical_position": "bottom",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 40
+      }
+    },
+    "featured_collection_VkL7it": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "fall into comfort",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "product_list": [],
+        "products_to_show": 12,
+        "enable_stack_products": false,
+        "show_view_all": false,
+        "button_select": "primary",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "8",
+        "make_products_full_width": true,
+        "number_of_column_mobile": 1.2,
+        "spacing_mobile": "16",
+        "text_alignment": "left",
+        "image_ratio": "adapt",
+        "show_video": false,
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "enable_vendor_link": false,
+        "show_product_rating": false,
+        "enable_quick_add_button": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 12,
+        "margin-bottom": 64
+      }
+    },
+    "newsletter_FPKpGD": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_9xDjKX": {
+          "type": "heading",
+          "settings": {
+            "heading": "join our newsletter",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "paragraph_Xxj7f6": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Be the first to know about new collections and exclusive offers.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_fkUWN9": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9xDjKX",
+        "paragraph_Xxj7f6",
+        "email_form_fkUWN9"
+      ],
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f4f0eb",
+        "margin-top": 80,
+        "margin-bottom": 80
+      }
+    }
+  },
+  "order": [
+    "separator_MqmnLB",
+    "rich_text_9GmFrG",
+    "16540314906fe3fb2b",
+    "main",
+    "rich_text_with_image_HmxbPt",
+    "button_XRmVGq",
+    "video_section_FNDy7p",
+    "featured_collection_VkL7it",
+    "newsletter_FPKpGD"
+  ]
+}

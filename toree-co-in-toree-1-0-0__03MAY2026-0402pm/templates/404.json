@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "settings": {
+        "heading": "Ooops!",
+        "font_size_mobile": 120,
+        "font_size_desktop": 260,
+        "subtext": "We can't find what you're looking for here. Click below to check our bestseller products.",
+        "link-text": "Check bestseller",
+        "button_select": "primary",
+        "button_disable_on_mobile": false,
+
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#EEE",
+        "color-overlay-opacity": 100,
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

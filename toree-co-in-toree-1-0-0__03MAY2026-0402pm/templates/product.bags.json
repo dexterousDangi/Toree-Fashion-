@@ -1,0 +1,821 @@
+{
+  "sections": {
+    "separator_GdxMtr": {
+      "type": "separator",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": true,
+        "color-background": "#eeeeee",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "breadcrumbs": {
+      "type": "main-breadcrumbs",
+      "settings": {
+        "full-width-enabled": false,
+        "text_color": "#8e8e8e",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 8,
+        "margin-bottom": 8
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "brand": "{{ product.vendor }}",
+            "enable_vendor_link": true,
+            "size_text": 140,
+            "size_text_mobile": 140
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_included": false,
+            "show_shipping_policy": true,
+            "size_text": 120,
+            "size_text_mobile": 120
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_swatch_names": "Color",
+            "variant_picture_swatch_names": "",
+            "thumb_size": 60,
+            "radius": "default",
+            "border_radius": 0,
+            "dropdown_swatch_names": "",
+            "margin-top": 8,
+            "margin-bottom": 0,
+            "size_icon": "check_mark",
+            "size_link": "",
+            "variant_name": "",
+            "size_content": "",
+            "metafield": "",
+            "enable-striped-rows": true
+          }
+        },
+        "information_popup_UYifi9": {
+          "type": "information_popup",
+          "disabled": true,
+          "settings": {
+            "size_icon": "none",
+            "size_link": "Size guide",
+            "size_content": "size-chart",
+            "metafield": "",
+            "enable-striped-rows": true
+          }
+        },
+        "separator_Kek6DY": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#ffffff",
+            "margin-top": 0,
+            "margin-bottom": 4
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "show_qty_selector": false,
+            "text_color": "rgba(0,0,0,0)",
+            "background_color": "rgba(0,0,0,0)"
+          }
+        },
+        "29da40c6-cfa9-48a7-8752-c3d433abe013": {
+          "type": "bulletpoints",
+          "settings": {
+            "metafield": "custom.features",
+            "default_text": ""
+          }
+        },
+        "a05fcf3e-8e1a-4f1f-8d97-2055eb17138d": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e6e6e6",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_open": false,
+            "icon": "none"
+          }
+        },
+        "d7a10012-067b-4be0-9dc8-dbf1edc7ceea": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e6e6e6",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "video_reels_tzeWPn": {
+          "type": "video_reels",
+          "settings": {
+            "heading": "Over 1,000 Happy Stories",
+            "show_play_pause": true,
+            "show_unmute": true,
+            "auto_advanced": true,
+            "enable_quick_add": true,
+            "hide_brand": false,
+
+            "video_reels_1_product": "",
+
+            "video_reels_2_product": "",
+
+            "video_reels_3_product": "",
+
+            "video_reels_4_product": "",
+
+            "video_reels_5_product": "",
+            "video_reels_6_product": ""
+          }
+        },
+        "separator_RXKqB6": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": false,
+            "color-background": "#e6e6e6",
+            "margin-top": 8,
+            "margin-bottom": 0
+          }
+        },
+        "separator_yhRkkM": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e6e6e6",
+            "margin-top": 16,
+            "margin-bottom": 0
+          }
+        },
+        "specification_Q4kxnw": {
+          "type": "specification",
+          "settings": {
+            "is_open": false,
+            "icon": "none",
+            "heading": "Specification",
+            "metafield": "custom.specification",
+            "color-background-odd": "#f4f4f4",
+            "color-text-odd": "#212121",
+            "color-text-left-opacity": 66
+          }
+        },
+        "separator_z8mAkH": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e6e6e6",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        },
+        "1c9b0bb2-fe62-4649-9439-76836162d773": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Wash & care",
+            "content": "",
+            "metafield_variables": "",
+            "page": "",
+            "icon": "none"
+          }
+        },
+        "separator_A6RJTr": {
+          "type": "separator",
+          "settings": {
+            "show-separator-line": true,
+            "color-background": "#e6e6e6",
+            "margin-top": 0,
+            "margin-bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "variant_picker",
+        "information_popup_UYifi9",
+        "separator_Kek6DY",
+        "buy_buttons",
+        "29da40c6-cfa9-48a7-8752-c3d433abe013",
+        "a05fcf3e-8e1a-4f1f-8d97-2055eb17138d",
+        "description",
+        "d7a10012-067b-4be0-9dc8-dbf1edc7ceea",
+        "video_reels_tzeWPn",
+        "separator_RXKqB6",
+        "separator_yhRkkM",
+        "specification_Q4kxnw",
+        "separator_z8mAkH",
+        "1c9b0bb2-fe62-4649-9439-76836162d773",
+        "separator_A6RJTr"
+      ],
+      "custom_css": [
+        "strong,.b {font-weight: 500;}"
+      ],
+      "settings": {
+        "enable_sticky_buy_button": true,
+        "full-width-enabled": false,
+        "desktop-media-size": "large",
+        "desktop-layout": "masonry",
+        "desktop-image-ratio": "original",
+        "enable_video_looping": true,
+        "video_controls": false,
+        "video_custom_play_controls": true,
+        "video_custom_mute_controls": false,
+        "enable-preselected-variant": true,
+        "enable-image-zoom": true,
+        "mobile-image": "normal",
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 12
+      }
+    },
+    "1662496800a8691438": {
+      "type": "features-banner",
+      "blocks": {
+        "16624968003d86b040-0": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Payment",
+            "text": "<p>Credit card, Klarna or PayPal</p>",
+            "link": ""
+          }
+        },
+        "16624968003d86b040-1": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Shipping & Delivery",
+            "text": "<p>24h  Green delivery </p>",
+            "link": ""
+          }
+        },
+        "16624968003d86b040-2": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Free Return",
+            "text": "<p>We have free return & exchange</p>",
+            "link": ""
+          }
+        },
+        "70e7cdcd-5772-4516-a78a-8156386de604": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Wonder Card",
+            "text": "<p>Special discount club card</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "16624968003d86b040-0",
+        "16624968003d86b040-1",
+        "16624968003d86b040-2",
+        "70e7cdcd-5772-4516-a78a-8156386de604"
+      ],
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 90,
+        "size_heading": 80,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 48,
+        "icon_layout": "left",
+        "columns_desktop": "4",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "#000000",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "#000000",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 12,
+        "margin-bottom": 48
+      }
+    },
+    "multicolumn_p9g3gk": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Y3GBnM": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Button label",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+
+          }
+        },
+        "column_hxPgfG": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Button label",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+
+          }
+        },
+        "column_dUjnGr": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Button label",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+
+          }
+        },
+        "column_TTAQYw": {
+          "type": "column",
+          "settings": {
+            "heading": "",
+            "heading_disable_on_mobile": false,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Button label",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "button_link_in_new_window": false,
+
+          }
+        }
+      },
+      "block_order": [
+        "column_Y3GBnM",
+        "column_hxPgfG",
+        "column_dUjnGr",
+        "column_TTAQYw"
+      ],
+      "disabled": true,
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "heading": "Our bestseller",
+        "swipe_on_mobile": true,
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "column_alignment": "center",
+        "size_heading": 100,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f1f1f1",
+        "margin-top": 40,
+        "margin-bottom": 48
+      }
+    },
+    "166249615917edf6d9": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Editor’s Picks",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "product_list": [],
+        "products_to_show": 12,
+        "enable_stack_products": false,
+        "show_view_all": true,
+        "button_select": "link",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "8",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2,
+        "spacing_mobile": "4",
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_video": false,
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "enable_vendor_link": true,
+        "show_product_rating": false,
+        "enable_quick_add_button": true,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f1f1f1",
+        "margin-top": 44,
+        "margin-bottom": 48
+      }
+    },
+    "rich_text_DgFYeV": {
+      "type": "rich-text",
+      "blocks": {
+        "text_3GCFKU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>About the Designer</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_kWAgre": {
+          "type": "heading",
+          "settings": {
+            "heading": "RYLKO",
+            "disable_on_mobile": false,
+            "size_heading": 330,
+            "size_heading_mobile": 200
+          }
+        }
+      },
+      "block_order": [
+        "text_3GCFKU",
+        "heading_kWAgre"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 40,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_text_tUbWRH": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_n7hpCV": {
+          "type": "heading",
+          "settings": {
+            "heading": "From Shoemaker’s Bench to Iconic Polish Craftsmanship",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_4UJ3yp": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><p>Born in a small workshop in Kalwaria Zebrzydowska, Ryłko has been perfecting the art of leather craftsmanship for over half a century. Blending timeless design, premium materials, and unrivaled comfort, each piece is a testament to Polish tradition and modern elegance.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_n7hpCV",
+        "text_4UJ3yp"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 64,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 32
+      }
+    },
+    "rich_text_6Eagi6": {
+      "type": "rich-text",
+      "blocks": {
+        "text_6tUGza": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Crafted by hand, made to last.</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_VkJkWT": {
+          "type": "heading",
+          "settings": {
+            "heading": "From Sketch to Masterpiece",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        }
+      },
+      "block_order": [
+        "text_6tUGza",
+        "heading_VkJkWT"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "shoppable_image_ePFVEG": {
+      "type": "shoppable-image",
+      "blocks": {
+        "benefit_hotspot_ANiKgR": {
+          "type": "benefit-hotspot",
+          "settings": {
+
+            "title": "Premium Leather Selection",
+            "text": "<p>Carefully chosen, high-quality natural leather for durability and elegance.</p>",
+            "coordinate_width": 42,
+            "coordinate_height": 19,
+            "coordinate_width_mobile": 31,
+            "coordinate_height_mobile": 13
+          }
+        },
+        "benefit_hotspot_WgTGHx": {
+          "type": "benefit-hotspot",
+          "settings": {
+
+            "title": "Handcrafted Precision",
+            "text": "<p>Each piece meticulously shaped and assembled by skilled artisans.</p>",
+            "coordinate_width": 62,
+            "coordinate_height": 28,
+            "coordinate_width_mobile": 77,
+            "coordinate_height_mobile": 13
+          }
+        },
+        "benefit_hotspot_zMmCFc": {
+          "type": "benefit-hotspot",
+          "settings": {
+
+            "title": "Design to Reality",
+            "text": "<p>Original sketches transformed into timeless, functional handbags.</p>",
+            "coordinate_width": 22,
+            "coordinate_height": 50,
+            "coordinate_width_mobile": 21,
+            "coordinate_height_mobile": 50
+          }
+        },
+        "dots_bmf7QW": {
+          "type": "dots",
+          "settings": {
+            "coordinate_width": 50,
+            "coordinate_height": 69,
+            "coordinate_width_mobile": 64,
+            "coordinate_height_mobile": 82,
+
+          }
+        },
+        "dots_Uh3TTJ": {
+          "type": "dots",
+          "settings": {
+            "coordinate_width": 29,
+            "coordinate_height": 70,
+            "coordinate_width_mobile": 13,
+            "coordinate_height_mobile": 81,
+
+          }
+        }
+      },
+      "block_order": [
+        "benefit_hotspot_ANiKgR",
+        "benefit_hotspot_WgTGHx",
+        "benefit_hotspot_zMmCFc",
+        "dots_bmf7QW",
+        "dots_Uh3TTJ"
+      ],
+      "name": "t:sections.shoppable-image.settings.presets.name",
+      "settings": {
+        "heading": "",
+
+        "full-width-enabled": false,
+        "show_vendor": true,
+
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "product_recommendations_TWKkdE": {
+      "type": "product-recommendations",
+      "name": "t:sections.product-recommendations.presets.name",
+      "settings": {
+        "heading": "Product recommendations",
+        "disable_on_mobile": false,
+        "products_to_show": 4,
+        "number_of_column_desktop": 4,
+        "make_products_full_width": false,
+        "show_secondary_image_on_hover": true,
+        "number_of_column_mobile": 2,
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_vendor": true,
+        "enable_vendor_link": true,
+        "show_product_rating": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 40,
+        "margin-bottom": 40
+      }
+    },
+    "ef9e2256-1b80-444a-88ca-994a07f6dd56": {
+      "type": "image-with-text",
+      "blocks": {
+        "9a654ebb-e95a-4173-8a03-349176fca102": {
+          "type": "text",
+          "settings": {
+            "text": "<p>New Arrivals</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "f01e3cf0-118d-405b-aaac-f027f871c93f": {
+          "type": "heading",
+          "settings": {
+            "heading": "casual SKIRTS",
+            "disable_on_mobile": false,
+            "size_heading": 380,
+            "size_heading_mobile": 250
+          }
+        },
+        "28377f09-4c66-4868-b0e9-02e2c7c6359a": {
+          "type": "button",
+          "settings": {
+            "button_select": "secondary",
+            "button_label": "Check now",
+
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "9a654ebb-e95a-4173-8a03-349176fca102",
+        "f01e3cf0-118d-405b-aaac-f027f871c93f",
+        "28377f09-4c66-4868-b0e9-02e2c7c6359a"
+      ],
+      "settings": {
+        "title": "",
+        "layout": "text_first",
+        "desktop-percentage-image-width": 50,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "#f5e5e5",
+        "color-overlay-opacity": 100,
+
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "center",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 40
+      }
+    },
+    "brands_7FgEQC": {
+      "type": "brands",
+      "blocks": {
+        "image_mVgfx6": {
+          "type": "image",
+          "settings": {
+
+            "link": ""
+          }
+        },
+        "image_LN6Cek": {
+          "type": "image",
+          "settings": {
+
+            "link": ""
+          }
+        },
+        "image_P4anBV": {
+          "type": "image",
+          "settings": {
+
+            "link": ""
+          }
+        },
+        "image_3cFhM3": {
+          "type": "image",
+          "settings": {
+
+            "link": ""
+          }
+        },
+        "image_aNhJ3Q": {
+          "type": "image",
+          "settings": {
+
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_mVgfx6",
+        "image_LN6Cek",
+        "image_P4anBV",
+        "image_3cFhM3",
+        "image_aNhJ3Q"
+      ],
+      "name": "t:sections.brands.settings.presets.name",
+      "settings": {
+        "heading": "Discover our Brands",
+        "animation": "marquee",
+        "animation_speed": "100",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 8
+      }
+    },
+    "cea92b66-9ab4-43f4-9dba-ce6afacd7898": {
+      "type": "newsletter",
+      "blocks": {
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "JOIN OUR NEWSLETTER",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Be the first to know about new collections and exclusive offers.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-email_form-1": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-heading-1",
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-paragraph-1",
+        "template--16387622535339__cea92b66-9ab4-43f4-9dba-ce6afacd7898-email_form-1"
+      ],
+      "settings": {
+        "color-body-text": "#000000",
+        "background_color": "#f4f0eb",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "separator_GdxMtr",
+    "breadcrumbs",
+    "main",
+    "1662496800a8691438",
+    "multicolumn_p9g3gk",
+    "166249615917edf6d9",
+    "rich_text_DgFYeV",
+    "image_with_text_tUbWRH",
+    "rich_text_6Eagi6",
+    "shoppable_image_ePFVEG",
+    "product_recommendations_TWKkdE",
+    "ef9e2256-1b80-444a-88ca-994a07f6dd56",
+    "brands_7FgEQC",
+    "cea92b66-9ab4-43f4-9dba-ce6afacd7898"
+  ]
+}

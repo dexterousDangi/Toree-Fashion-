@@ -1,0 +1,852 @@
+{
+  "sections": {
+    "slideshow_hEDEp6": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_nmXjGK": {
+          "type": "slide",
+          "settings": {
+            "subheading": "Discover new collection",
+            "subheading_disable_on_mobile": false,
+            "heading": "Autumn Winter '25",
+            "heading_disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 160,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "secondary",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "#ab9f93",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        },
+        "slide_Nw6YV3": {
+          "type": "slide",
+          "settings": {
+            "subheading": "Our Bestseller",
+            "subheading_disable_on_mobile": false,
+            "heading": "rylko BAG",
+            "heading_disable_on_mobile": false,
+            "size_heading": 360,
+            "size_heading_mobile": 160,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "secondary",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "second_button_select": "primary",
+            "second_button_label": "",
+            "button_disable_on_mobile_second": false,
+            "second_button_link": "",
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+
+            "desktop_text_vertical_position": "center",
+            "desktop_text_horizontal_position": "center",
+
+            "mobile_text_vertical_position": "center",
+            "mobile_text_horizontal_position": "center",
+            "out-background-color": "#ab9f93",
+            "out-text-color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "slide_nmXjGK",
+        "slide_Nw6YV3"
+      ],
+      "name": "t:sections.slideshow.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "auto-rotate": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "heading_color": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "out_hero_mobile": true,
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "compact-size-enabled": false,
+        "size_heading": 140,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-bg-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+        "margin-top": 60,
+        "margin-bottom": 60
+      }
+    },
+    "featured_collection_mVXnBw": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "our bestseller",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "product_list": [],
+        "products_to_show": 5,
+        "enable_stack_products": false,
+        "show_view_all": false,
+        "button_select": "link",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "8",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "4",
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_video": false,
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "enable_vendor_link": true,
+        "show_product_rating": false,
+        "enable_quick_add_button": true,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 36
+      }
+    },
+    "button_HP6QJk": {
+      "type": "button",
+      "name": "t:sections.button.presets.name",
+      "settings": {
+        "button_select": "link",
+        "button_horizontal_position": "center",
+        "button_label": "View all Bags",
+
+        "margin-top": 0,
+        "margin-bottom": 20,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    },
+    "collage_BnA3bp": {
+      "type": "collage",
+      "blocks": {
+        "image_ejqKgR": {
+          "type": "image",
+          "settings": {
+            "heading": "30+ artisans",
+            "heading_disable_on_mobile": false,
+            "size_heading": 220,
+            "size_heading_mobile": 120,
+            "text": "<p>work with us to handcraft each <br/>unique piece with care and precision.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "left",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 100
+          }
+        },
+        "image_VH8MfF": {
+          "type": "image",
+          "settings": {
+            "heading": "40%",
+            "heading_disable_on_mobile": false,
+            "size_heading": 500,
+            "size_heading_mobile": 300,
+            "text": "<p>less water is used in our production compared to traditional manufacturing methods.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "left",
+            "color-body-text": "rgba(0,0,0,0)",
+            "color-overlay": "#e9e3da",
+            "color-overlay-opacity": 100
+          }
+        },
+        "image_kQeVJG": {
+          "type": "image",
+          "settings": {
+            "heading": "99%",
+            "heading_disable_on_mobile": false,
+            "size_heading": 500,
+            "size_heading_mobile": 300,
+            "text": "<p>of our fabrics come from recycled or upcycled sources.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "primary",
+            "button_label": "",
+            "button_disable_on_mobile": false,
+            "button_link": "",
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "left",
+            "color-body-text": "#ffffff",
+            "color-overlay": "#212121",
+            "color-overlay-opacity": 100
+          }
+        }
+      },
+      "block_order": [
+        "image_ejqKgR",
+        "image_VH8MfF",
+        "image_kQeVJG"
+      ],
+      "disabled": true,
+      "name": "t:sections.collage.settings.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "desktop_layout": "row",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "grid_view_KfQaXF": {
+      "type": "grid-view",
+      "blocks": {
+        "image_nHKegH": {
+          "type": "image",
+          "settings": {
+            "heading": "Top handles bag",
+            "heading_disable_on_mobile": false,
+            "size_heading": 140,
+            "size_heading_mobile": 120,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "image_jKydee": {
+          "type": "image",
+          "settings": {
+            "heading": "mini bags",
+            "heading_disable_on_mobile": false,
+            "size_heading": 140,
+            "size_heading_mobile": 120,
+            "text": "",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "button_link_in_new_window": false,
+            "color-body-text": "#ffffff",
+            "color-overlay": "rgba(0,0,0,0)",
+            "color-overlay-opacity": 0,
+
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+            "mobile_text_vertical_position": "bottom",
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_nHKegH",
+        "image_jKydee"
+      ],
+      "name": "t:sections.grid-view.settings.presets.name",
+      "settings": {
+        "title": "",
+        "swipe_on_mobile": false,
+        "full-width-enabled": true,
+        "image_ratio": "adapt",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_pPPnJK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_chRhxX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Most Wanted Deals",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "countdown_timer_zyrpGh": {
+          "type": "countdown_timer",
+          "settings": {
+            "end_datetime": "2025-12-31 23:59",
+            "expired_message": "",
+            "labels_below": true,
+            "timer_style": "headline",
+            "scale_timer": 100,
+            "scale_timer_mobile": 80
+          }
+        }
+      },
+      "block_order": [
+        "heading_chRhxX",
+        "countdown_timer_zyrpGh"
+      ],
+      "name": "t:sections.rich-text.presets.name__2",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "transparent",
+        "background_color": "transparent",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "featured_collection_4neiQf": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "product_list": [],
+        "products_to_show": 4,
+        "enable_stack_products": true,
+        "show_view_all": true,
+        "button_select": "primary",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "8",
+        "make_products_full_width": false,
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "4",
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_video": false,
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "enable_vendor_link": true,
+        "show_product_rating": false,
+        "enable_quick_add_button": true,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    },
+    "product_slider_ndKVRx": {
+      "type": "product-slider",
+      "blocks": {
+        "product_B3JYrF": {
+          "type": "product",
+          "settings": {
+            "slider_product": "elegant-handbag-with-gold-details",
+
+            "text_color": "rgba(0,0,0,0)",
+            "background_color": "#f3ece8",
+            "heading": "Your everyday luxury",
+            "text": "",
+            "promo_text_color": "#ffffff",
+
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_horizontal_position": "center"
+          }
+        },
+        "product_hk86a8": {
+          "type": "product",
+          "settings": {
+            "slider_product": "elegant-handbag-with-gold-details",
+
+            "text_color": "rgba(0,0,0,0)",
+            "background_color": "#f3ece8",
+            "heading": "Details that make   the difference",
+            "text": "",
+            "promo_text_color": "#ffffff",
+
+            "desktop_text_vertical_position": "bottom",
+            "desktop_text_horizontal_position": "left",
+
+            "mobile_text_horizontal_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "product_B3JYrF",
+        "product_hk86a8"
+      ],
+      "name": "t:sections.products_slider.presets.name",
+      "settings": {
+        "heading": "",
+        "full-width-enabled": true,
+        "text_alignment": "center",
+        "product_name_style": "body",
+        "show_vendor": true,
+        "show_rating": false,
+        "layout": "left",
+        "size_heading": 140,
+        "size_heading_mobile": 120,
+        "color-heading-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "collection_list_AfYJ64": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_kmkre4": {
+          "type": "featured_collection",
+          "settings": {
+
+            "text_collection": ""
+          }
+        },
+        "featured_collection_3kaBgE": {
+          "type": "featured_collection",
+          "settings": {
+            "text_collection": ""
+          }
+        },
+        "featured_collection_j4rP3a": {
+          "type": "featured_collection",
+          "settings": {
+            "text_collection": ""
+          }
+        },
+        "featured_collection_JinTzU": {
+          "type": "featured_collection",
+          "settings": {
+            "text_collection": ""
+          }
+        },
+        "featured_collection_mnhzQ8": {
+          "type": "featured_collection",
+          "settings": {
+            "text_collection": ""
+          }
+        },
+        "featured_collection_eBVfNQ": {
+          "type": "featured_collection",
+          "settings": {
+            "text_collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_kmkre4",
+        "featured_collection_3kaBgE",
+        "featured_collection_j4rP3a",
+        "featured_collection_JinTzU",
+        "featured_collection_mnhzQ8",
+        "featured_collection_eBVfNQ"
+      ],
+      "disabled": true,
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "heading": "Collection list",
+        "enable_swipe": false,
+        "disable_images": true,
+        "text_alignment": "left",
+        "number_of_column_desktop": 6,
+        "spacing_desktop": "24",
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "16",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 20
+      }
+    },
+    "rich_text_nrUfDE": {
+      "type": "rich-text",
+      "blocks": {
+        "text_aKHx4G": {
+          "type": "text",
+          "settings": {
+            "text": "<p>About the Designer</p>",
+            "disable_on_mobile": false
+          }
+        },
+        "heading_pEwQhL": {
+          "type": "heading",
+          "settings": {
+            "heading": "RYLKO",
+            "disable_on_mobile": false,
+            "size_heading": 300,
+            "size_heading_mobile": 200
+          }
+        }
+      },
+      "block_order": [
+        "text_aKHx4G",
+        "heading_pEwQhL"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "section_width": "regular",
+        "desktop_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_scrolling_text_zYLwTG": {
+      "type": "image-with-scrolling-text",
+      "blocks": {
+        "image_CEHmpF": {
+          "type": "image",
+          "settings": {
+
+            "heading": "From Workshop Origins to Polish Craftsmanship Icon",
+            "size_heading": 130,
+            "size_heading_mobile": 100,
+            "text": "Born in a small workshop in Kalwaria Zebrzydowska, Ryłko has been perfecting the art of leather craftsmanship for over half a century. Blending timeless design, premium materials, and unrivaled comfort, each piece is a testament to Polish tradition and modern elegance.",
+            "button_select": "link",
+            "button_label": "Discover collection",
+
+            "disable_on_mobile": false
+          }
+        },
+        "image_ebneBU": {
+          "type": "image",
+          "settings": {
+
+            "heading": "Step Into Everyday Elegance",
+            "size_heading": 130,
+            "size_heading_mobile": 100,
+            "text": "At RYŁKO, footwear is more than just an accessory—it’s a part of life’s journey. Each pair is designed to accompany you through everyday moments with confidence and style. From refined classics to modern silhouettes, our collections combine Polish craftsmanship with contemporary trends, ensuring that comfort and elegance walk side by side.",
+            "button_select": "link",
+            "button_label": "About",
+
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "image_CEHmpF",
+        "image_ebneBU"
+      ],
+      "name": "t:sections.image_with_scrolling_text.name",
+      "settings": {
+        "layout": "image_first",
+        "full-width-enabled": false,
+        "image_ratio": "adapt",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "image_with_text_GVnnXC": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_3RhC87": {
+          "type": "heading",
+          "settings": {
+            "heading": "From Workshop Origins to Polish Craftsmanship Icon",
+            "disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "text_RzTzY4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Born in a small workshop in Kalwaria Zebrzydowska, Ryłko has been perfecting the art of leather craftsmanship for over half a century. Blending timeless design, premium materials, and unrivaled comfort, each piece is a testament to Polish tradition and modern elegance.</p>",
+            "text_style": "body",
+            "disable_on_mobile": false
+          }
+        },
+        "button_t6DHEm": {
+          "type": "button",
+          "settings": {
+            "button_select": "link",
+            "button_label": "About us",
+
+            "disable_on_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3RhC87",
+        "text_RzTzY4",
+        "button_t6DHEm"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "title": "",
+        "layout": "image_first",
+        "desktop-percentage-image-width": 61,
+        "full-width-enabled": false,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "section-color-body-text": "rgba(0,0,0,0)",
+        "section-color-overlay": "rgba(0,0,0,0)",
+        "section-color-overlay-opacity": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "color-overlay": "rgba(0,0,0,0)",
+        "color-overlay-opacity": 100,
+
+        "desktop_text_vertical_position": "center",
+        "desktop_text_horizontal_position": "left",
+        "mobile_text_horizontal_position": "center",
+        "margin-top": 0,
+        "margin-bottom": 28
+      }
+    },
+    "multicolumn_3nkWbk": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_6WQbni": {
+          "type": "column",
+          "settings": {
+            "heading": "Casual Dress by Moe",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Unlock the Secrets of Causal Dress.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "button_link_in_new_window": false,
+
+          }
+        },
+        "column_Hy7UdN": {
+          "type": "column",
+          "settings": {
+            "heading": "shopper bag by rylko",
+            "heading_disable_on_mobile": false,
+            "text": "<p>Timeless elegance for every day.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "button_link_in_new_window": false,
+
+          }
+        },
+        "column_feWFnf": {
+          "type": "column",
+          "settings": {
+            "heading": "Modern Elegant",
+            "heading_disable_on_mobile": false,
+            "text": "<p>The new season is on the horizon.</p>",
+            "text_disable_on_mobile": false,
+            "button_select": "link",
+            "button_label": "Check now",
+            "button_disable_on_mobile": false,
+
+            "button_link_in_new_window": false,
+
+          }
+        }
+      },
+      "block_order": [
+        "column_6WQbni",
+        "column_Hy7UdN",
+        "column_feWFnf"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "heading": "world of velour fashion",
+        "swipe_on_mobile": true,
+        "full-width-enabled": false,
+        "image_ratio": "square",
+        "column_alignment": "center",
+        "size_heading": 90,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 0,
+        "margin-bottom": 48
+      }
+    },
+    "separator_kfbCUj": {
+      "type": "separator",
+      "name": "t:sections.separator.presets.name",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": true,
+        "color-background": "#eeeeee",
+        "margin-top": 0,
+        "margin-bottom": 0
+      }
+    },
+    "features_banner_BWweRp": {
+      "type": "features-banner",
+      "blocks": {
+        "image_AVMqhp": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Payment",
+            "text": "<p>Credit card, Klarna or PayPal</p>",
+            "link": ""
+          }
+        },
+        "image_jCpLRB": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Shipping & Delivery",
+            "text": "<p>24h Green delivery</p>",
+            "link": ""
+          }
+        },
+        "image_iwVX3R": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Free Return",
+            "text": "<p>We have free return & exchange</p>",
+            "link": ""
+          }
+        },
+        "image_jdBKqw": {
+          "type": "image",
+          "settings": {
+
+            "select_icon": "bag",
+            "heading": "Wonder Card",
+            "text": "<p>Special discount club card</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_AVMqhp",
+        "image_jCpLRB",
+        "image_iwVX3R",
+        "image_jdBKqw"
+      ],
+      "settings": {
+        "heading": "",
+        "size_heading_mobile": 80,
+        "size_heading": 70,
+        "icon_width_mobile": 36,
+        "icon_width_desktop": 48,
+        "icon_layout": "center",
+        "columns_desktop": "4",
+        "icon_layout_mobile": "grid",
+        "color_body_icon": "rgba(0,0,0,0)",
+        "color_background_icon": "rgba(0,0,0,0)",
+        "color_body_text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 28,
+        "margin-bottom": 48
+      }
+    },
+    "newsletter_ifG89Q": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_j6yGgF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join Our Newsletter",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "paragraph_YdRnFj": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Be the first to know about new collections and exclusive offers.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_TFURc6": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_j6yGgF",
+        "paragraph_YdRnFj",
+        "email_form_TFURc6"
+      ],
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f4f0eb",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "slideshow_hEDEp6",
+    "main",
+    "featured_collection_mVXnBw",
+    "button_HP6QJk",
+    "collage_BnA3bp",
+    "grid_view_KfQaXF",
+    "rich_text_pPPnJK",
+    "featured_collection_4neiQf",
+    "product_slider_ndKVRx",
+    "collection_list_AfYJ64",
+    "rich_text_nrUfDE",
+    "image_with_scrolling_text_zYLwTG",
+    "image_with_text_GVnnXC",
+    "multicolumn_3nkWbk",
+    "separator_kfbCUj",
+    "features_banner_BWweRp",
+    "newsletter_ifG89Q"
+  ]
+}

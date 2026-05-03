@@ -1,0 +1,132 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "featured_image": {
+          "type": "featured_image",
+          "settings": {
+            "full_width_enabled": false,
+            "slide_height": "adapt_to_first_image",
+            "desktop_fixed_height": 600,
+            "mobile_fixed_height": 300
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "blog_show_date": true,
+            "blog_show_author": true,
+            "size_heading": 150,
+            "size_heading_mobile": 100,
+            "color-body-text": "#000000"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {
+          }
+        },
+        "social_sharing": {
+          "type": "social_sharing",
+          "settings": {
+            "share_text": "Share this article",
+            "share_facebook": true,
+            "share_twitter": true,
+            "share_pinterest": true,
+            "share_mail": true
+          }
+        }
+      },
+      "block_order": [
+        "featured_image",
+        "title",
+        "content",
+        "social_sharing"
+      ],
+      "settings": {
+        "margin-top": 0,
+        "margin-bottom": 48
+      }
+    },
+    "separator_gKXg7C": {
+      "type": "separator",
+      "settings": {
+        "heading": "",
+        "show-separator-line": true,
+        "full-width-line": true,
+        "color-background": "#dddddd",
+        "margin-top": 0,
+        "margin-bottom": 12
+      }
+    },
+    "blog_posts_agMgeG": {
+      "type": "blog-posts",
+      "settings": {
+        "heading": "all blog post",
+        "swipe_on_mobile": false,
+        "full-width-enabled": true,
+        "blog": "news",
+        "post_limit": 3,
+        "show_date": true,
+        "show_author": false,
+        "show_view_all": false,
+        "view_all_button_select": "link",
+        "show_image": true,
+        "image_ratio": "adapt",
+        "column_alignment": "left",
+        "button_select": "link",
+        "size_heading": 90,
+        "size_heading_mobile": 100,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "margin-top": 16,
+        "margin-bottom": 40
+      }
+    },
+    "newsletter_Uhx9VW": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_Mhi8ML": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join Our Newsletter",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "paragraph_LzrT4a": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Be the first to know about new collections and exclusive offers.<\/p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_zEYjna": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Mhi8ML",
+        "paragraph_LzrT4a",
+        "email_form_zEYjna"
+      ],
+      "settings": {
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "#f3f0ea",
+        "margin-top": 76,
+        "margin-bottom": 76
+      }
+    }
+  },
+  "order": [
+    "main",
+    "separator_gKXg7C",
+    "blog_posts_agMgeG",
+    "newsletter_Uhx9VW"
+  ]
+}

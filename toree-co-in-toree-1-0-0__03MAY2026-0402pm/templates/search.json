@@ -1,0 +1,68 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-search",
+      "settings": {
+        "products_per_page": 24,
+        "columns_mobile": "2",
+        "columns_desktop": "4",
+        "spacing_desktop": "8",
+        "full-width-enabled": false,
+        "spacing_mobile": "16",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "enable_vendor_link": true,
+        "show_product_rating": false,
+        "enable_quick_add_button": false,
+        "enable_sorting": true,
+        "enable_filtering": false,
+        "filter_position": "drawer",
+        "margin-top": 32,
+        "margin-bottom": 32
+      }
+    },
+    "newsletter_k7mRcT": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_9iBNNU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join Our Newsletter",
+            "heading_disable_on_mobile": false,
+            "size_heading": 100,
+            "size_heading_mobile": 100
+          }
+        },
+        "paragraph_GAgGJk": {
+          "type": "paragraph",
+          "settings": {
+            "paragraph": "<p>Be the first to know about new collections and exclusive offers.</p>",
+            "text_disable_on_mobile": false
+          }
+        },
+        "email_form_Dnt7Y7": {
+          "type": "email_form",
+          "settings": {
+            "button_select": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9iBNNU",
+        "paragraph_GAgGJk",
+        "email_form_Dnt7Y7"
+      ],
+      "settings": {
+        "color-body-text": "#000000",
+        "background_color": "#f4f0eb",
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "newsletter_k7mRcT"
+  ]
+}
